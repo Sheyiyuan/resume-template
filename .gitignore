@@ -1,0 +1,8 @@
+.idea/
+.vscode/
+.kiro/
+*.swp
+
+**/.DS_Store
+*.pdf
+resume-private/
